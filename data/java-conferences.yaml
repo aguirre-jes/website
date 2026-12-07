@@ -855,6 +855,7 @@
   online: true
   hybrid: false
   cfp_url: https://sessionize.com/quarkusdev2027/
+  cfp_closes: '2026-12-04'
 - slug: jfokus-2027
   name: Jfokus
   url: https://www.jfokus.se/
@@ -1061,6 +1062,7 @@
   latitude: 37.9838
   longitude: 23.7275
   cfp_url: https://dvgr27.cfp.dev/
+  cfp_closes: '2026-12-04'
 - slug: digital-crafts-day-2027
   name: Digital Crafts Day
   url: https://dc-nordoberpfalz.de/DigitalCraftsDay/2027
@@ -1096,6 +1098,7 @@
   city: Kraków
   country: Poland
   cfp_url: https://sessionize.com/kotlinconf-2027
+  cfp_closes: '2026-12-04'
 - slug: jcon-europe-2027
   name: JCON EUROPE
   url: https://2027.europe.jcon.one/
