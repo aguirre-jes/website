@@ -1050,6 +1050,7 @@
   latitude: 50.8503
   longitude: 4.3517
   cfp_url: https://ocxconf.org/call-for-proposals/
+  cfp_closes: '2026-12-06'
 - slug: devoxx-greece-2027
   name: Devoxx Greece
   url: https://devoxx.gr/
